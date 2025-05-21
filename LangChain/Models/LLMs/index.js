@@ -3,7 +3,7 @@ import "dotenv/config";
 
 const llm = new OpenAI({
   model: "gpt-3.5-turbo",
-  apikey: process.env.OPEN_API_KEY,
+  apikey: process.env.OPENAI_API_KEY,
 });
 
 const res = await llm.invoke("What is the capital of Nepal?");
